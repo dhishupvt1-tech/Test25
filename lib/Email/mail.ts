@@ -10,7 +10,7 @@ export const sendVerificationEmail = async (
   const confirmLink = `${domain}/auth/new-verification?token=${token}`;
 
   await resend.emails.send({
-    from: "mail@qrtickets.software",
+    from: "invite-QrTickets@qrgenerator.co.in",
     to: email,
     subject: "Confirm your email",
     html: `
@@ -41,7 +41,7 @@ export const sendPasswordResetEmail = async (
   const resetLink = `${domain}/auth/new-password?token=${token}`;
 
   await resend.emails.send({
-    from: "mail@qrtickets.software",
+    from: "passwordreset@qrgenerator.co.in",
     to: email,
     subject: "Reset your password",
     html: `
